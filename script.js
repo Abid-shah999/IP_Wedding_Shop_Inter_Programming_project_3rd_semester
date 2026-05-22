@@ -1,9 +1,9 @@
-// 🌙 Dark/Light Mode Toggle
+
 document.getElementById("modeToggle").addEventListener("click", () => {
   document.body.classList.toggle("dark-mode");
 });
 
-// 🛒 Cart Handling
+
 let cart = [];
 
 function addToCart(productName, priceBDT) {
@@ -59,7 +59,7 @@ function pay() {
   displayCart();
 }
 
-// 📝 Signup
+
 document.getElementById("signupForm").addEventListener("submit", function(e) {
   e.preventDefault();
   let email = document.getElementById("signupEmail").value.trim();
@@ -75,7 +75,7 @@ document.getElementById("signupForm").addEventListener("submit", function(e) {
   document.getElementById("signupMessage").textContent = "Signup successful! You can now login.";
 });
 
-// 🔑 Login
+
 document.getElementById("loginForm").addEventListener("submit", function(e) {
   e.preventDefault();
   let email = document.getElementById("email").value.trim();
@@ -96,7 +96,7 @@ document.getElementById("loginForm").addEventListener("submit", function(e) {
   }
 });
 
-// 🚪 Logout
+/
 function logout() {
   document.getElementById("loginMessage").textContent = "Logged out!";
   document.getElementById("signup").classList.remove("hidden");
