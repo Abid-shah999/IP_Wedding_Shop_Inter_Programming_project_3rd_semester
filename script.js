@@ -96,7 +96,7 @@ document.getElementById("loginForm").addEventListener("submit", function(e) {
   }
 });
 
-/
+
 function logout() {
   document.getElementById("loginMessage").textContent = "Logged out!";
   document.getElementById("signup").classList.remove("hidden");
